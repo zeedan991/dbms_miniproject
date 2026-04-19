@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+COMMANDS.md
+INITIAL_PROMPT.MD
+sql/teacher_demo.sql
+*.log
